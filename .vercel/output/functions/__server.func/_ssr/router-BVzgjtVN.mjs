@@ -1,9 +1,9 @@
 import { i as __toESM, n as __exportAll } from "../_runtime.mjs";
-import { K as require_react, _ as createFileRoute, b as require_jsx_runtime, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, v as createRootRoute, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-import { n as TriangleAlert } from "../_libs/lucide-react.mjs";
+import { _ as createFileRoute, b as require_jsx_runtime, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, q as require_react, v as createRootRoute, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-Jqkim_tg.js
-var router_Jqkim_tg_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
+import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/router-BVzgjtVN.js
+var router_BVzgjtVN_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var FALLBACK_MESSAGE = "An unexpected error occurred. Try reloading the page.";
@@ -331,8 +331,9 @@ function PreviewHostBridge() {
 	}, [router]);
 	return null;
 }
-var styles_default = "/assets/styles-wQeMJNS0.css";
-var APP_NAME = "Thưa";
+var styles_default = "/assets/styles-BDoOBoVx.css";
+var APP_NAME = "PCA Study";
+var assetBase = "/";
 var Route$1 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -343,15 +344,19 @@ var Route$1 = createRootRoute({
 			},
 			{ title: APP_NAME },
 			{
+				name: "description",
+				content: "Study Google Professional Cloud Architect practice questions."
+			},
+			{
 				name: "theme-color",
-				content: "#14120e"
+				content: "#0b1220"
 			}
 		],
 		links: [
 			{
 				rel: "icon",
 				type: "image/svg+xml",
-				href: "/favicon.svg"
+				href: `${assetBase}favicon.svg`
 			},
 			{
 				rel: "preconnect",
@@ -364,7 +369,7 @@ var Route$1 = createRootRoute({
 			},
 			{
 				rel: "stylesheet",
-				href: "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap"
+				href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap"
 			},
 			{
 				rel: "stylesheet",
@@ -372,11 +377,11 @@ var Route$1 = createRootRoute({
 			},
 			{
 				rel: "manifest",
-				href: "/__grok/manifest.webmanifest"
+				href: `${assetBase}__grok/manifest.webmanifest`
 			},
 			{
 				rel: "apple-touch-icon",
-				href: "/__grok/icon-180.png"
+				href: `${assetBase}__grok/icon-180.png`
 			}
 		]
 	}),
@@ -391,7 +396,7 @@ var Route$1 = createRootRoute({
 		] })]
 	})
 });
-var $$splitComponentImporter = () => import("./routes-rYWXVMmB.mjs");
+var $$splitComponentImporter = () => import("./routes-bOuOAVl2.mjs");
 var rootRouteChildren = { IndexRoute: createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter, "component") }).update({
 	id: "/",
 	path: "/",
@@ -406,4 +411,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { getRouter, router_Jqkim_tg_exports as t };
+export { getRouter, router_BVzgjtVN_exports as t };

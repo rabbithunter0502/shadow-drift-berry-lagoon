@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
-  --font-display: "Fraunces", "Be Vietnam Pro", serif;
-  --color-bg: #14120e;
-  --color-surface: #221e18;
-  --color-raised: #2c271f;
-  --color-fg: #f3ecdf;
-  --color-muted: #a39888;
-  --color-line: #3a342b;
-  --color-accent: #d4724b;
-  --color-accent-fg: #1a120e;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader", "Manrope", ui-serif, Georgia, serif;
+  --color-bg: #0b1220;
+  --color-surface: #141c2c;
+  --color-raised: #1c2638;
+  --color-fg: #e8eef7;
+  --color-muted: #8b9bb4;
+  --color-line: #2a364c;
+  --color-accent: #2dd4bf;
+  --color-accent-fg: #06201b;
+  --color-rose: #fb7185;
   --radius-card: 1rem;
 }
 
@@ -35,19 +36,14 @@
     cursor: pointer;
   }
 
-  input[type="checkbox"] {
-    accent-color: var(--color-accent);
-    width: 1.25rem;
-    height: 1.25rem;
-  }
-
   ::selection {
-    background: var(--color-accent);
-    color: var(--color-accent-fg);
+    background: color-mix(in oklab, var(--color-accent) 55%, transparent);
+    color: var(--color-fg);
   }
 
   h1,
-  h2 {
+  h2,
+  h3 {
     text-wrap: balance;
   }
 
@@ -58,21 +54,50 @@
 
 .tap {
   transition-property: scale, background-color, color, border-color, opacity;
-  transition-duration: 150ms;
+  transition-duration: 160ms;
   transition-timing-function: ease-out;
 }
 
 .tap:active:not(:disabled) {
-  scale: 0.96;
+  scale: 0.98;
 }
 
-.dock {
-  padding-bottom: env(safe-area-inset-bottom);
+.pca-shell {
+  background:
+    radial-gradient(1200px 500px at 10% -10%, color-mix(in oklab, var(--color-accent) 18%, transparent), transparent 60%),
+    radial-gradient(900px 420px at 90% 0%, color-mix(in oklab, #60a5fa 14%, transparent), transparent 55%),
+    var(--color-bg);
 }
 
-.voxel-stage canvas {
-  display: block;
-  touch-action: none;
+.bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+.bg-glow {
+  background: radial-gradient(
+    ellipse at top,
+    color-mix(in oklab, var(--color-accent) 20%, transparent),
+    transparent 70%
+  );
+}
+
+.animate-fade-in {
+  animation: pca-fade 220ms ease-out;
+}
+
+@keyframes pca-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -86,5 +111,9 @@
 
   .tap:active:not(:disabled) {
     scale: 1;
+  }
+
+  .animate-fade-in {
+    animation: none;
   }
 }

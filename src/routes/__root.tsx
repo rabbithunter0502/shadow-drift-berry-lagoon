@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Thưa";
+const APP_NAME = "PCA Study";
 const assetBase = import.meta.env.BASE_URL || "/";
 
 export const Route = createRootRoute({
@@ -12,7 +12,11 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: APP_NAME },
-      { name: "theme-color", content: "#14120e" },
+      {
+        name: "description",
+        content: "Study Google Professional Cloud Architect practice questions.",
+      },
+      { name: "theme-color", content: "#0b1220" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: `${assetBase}favicon.svg` },
@@ -20,7 +24,7 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap",
       },
       { rel: "stylesheet", href: appCss },
       { rel: "manifest", href: `${assetBase}__grok/manifest.webmanifest` },
